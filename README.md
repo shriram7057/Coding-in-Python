@@ -2,8 +2,7 @@
 <table border="1" cellpadding="12" cellspacing="0" width="100%" align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/shriram7057/shriram7057/blob/main/Python.gif?raw=true" width="200" />
-      <h1>Programming in Python 🐍🚀</h1>
+<img src="https://skillicons.dev/icons?i=python" width="150"/>      <h1>Programming in Python 🐍🚀</h1>
       <p><b>Automation • Problem Solving • Data Structures • Scripting</b></p>
     </td>
   </tr>
